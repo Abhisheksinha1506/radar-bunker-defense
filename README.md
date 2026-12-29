@@ -8,6 +8,9 @@ Hold a military research bunker against waves of aliens, guided by a sweeping ra
 
 **Play it:** https://radar-bunker-defense.vercel.app
 
+
+![radar-bunker-defense Architecture](docs/architecture.svg)
+
 ## Features
 
 - **5-wave alien assault** — crawler swarms, spitter ranged attacks, and
