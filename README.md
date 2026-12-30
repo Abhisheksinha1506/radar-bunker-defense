@@ -8,29 +8,7 @@ Hold a military research bunker against waves of aliens, guided by a sweeping ra
 
 **Play it:** https://radar-bunker-defense.vercel.app
 
-![radar-bunker-defense Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, sim.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["begin, layer, panel, paintConsole"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["React"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Radar Bunker Defense](docs/screenshot.jpg)
 
 ## Features
 
